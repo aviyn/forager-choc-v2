@@ -19,7 +19,7 @@ Photos and design notes for the original Choc v1 Forager are in the [original Fo
 
 The new case was designed in Fusion for the 19 × 19 mm board. Printable STEP and STL files are in [`exports/case/`](/exports/case/). It has four parts:
 
-- **Top plate:** Choc v2 cutouts, shallower switch-puller grooves, four countersunk M2 screw holes, and three 1.75 mm holes for the LED light pipes.
+- **Top plate:** Choc v2 cutouts, shallower switch-puller grooves, four countersunk M2 screw holes, and three 1.8 mm holes for the LED light pipes (1.75 mm filament).
 - **Base:** a 1 mm deeper shell (bottom at Z −7.6) that fits a **601230** LiPo between two filleted floor ribs. It also has:
   - five bevelled screw posts, with countersunk M2 holes from below;
   - a 13 × 6.5 mm USB-C pocket;

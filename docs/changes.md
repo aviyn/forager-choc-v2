@@ -67,7 +67,7 @@ This fork modifies the [original Forager](https://github.com/carrefinho/forager)
 | LED supply | 3V3 (pad 10) | 3V3 (pad 10) |
 
 - **LED order:** the chain runs left to right (+x) on both halves. On the left half LED1 is the outer LED (nearest the XIAO); on the right half LED1 is the inner LED. Firmware has to map the indices accordingly.
-- **Light pipes:** the top plate has a 1.75 mm hole centred on each LED, at the six (x, -47.75) positions. The light pipes are short pieces cut from translucent 1.75 mm 3D-printer filament (see [Case](#case-left-half)).
+- **Light pipes:** the top plate has a 1.8 mm hole centred on each LED, at the six (x, -47.75) positions. The light pipes are short pieces cut from translucent 1.75 mm 3D-printer filament (see [Case](#case-left-half)).
 - **Soldering:** four LED ground pads use a via in the pad. Some solder wicks into the open hole, so use a little more solder, or order filled or capped vias.
 - Per-LED 100 nF decoupling capacitors were left out.
 
