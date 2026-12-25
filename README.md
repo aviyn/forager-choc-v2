@@ -61,7 +61,10 @@ The ZMK config for this fork is in **[forager-choc-v2-zmk](https://github.com/av
 - [GEIGEIGEIST/TOTEM](https://github.com/GEIGEIGEIST/TOTEM): XIAO PCB footprint and general placement
 - [ebastler/marbastlib](https://github.com/ebastler/marbastlib): symbols and PCB footprints
 - [caksoylar/zmk-rgbled-widget](https://github.com/caksoylar/zmk-rgbled-widget): RGB LED functionality
+- [koktoh/keyswitch_model](https://github.com/koktoh/keyswitch_model): Kailh Choc v2 switch 3D models, CC BY-NC-SA 4.0 (repositioned and recoloured in the assembly)
 
 ## License
 
 The original Forager and this fork are released under the [CERN Open Hardware Licence Version 2 - Permissive](/LICENSE).
+
+The Choc v2 switch models (`SW_Kailh_Choc_V2_wizard.wrl`, and the switches inside `forager_left_case.sc` and shown in the renders) are by koktoh and remain under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not the CERN licence.
